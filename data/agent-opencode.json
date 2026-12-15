@@ -1,0 +1,2960 @@
+{
+  "daily": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 6187392,
+      "date": "2026-05-11",
+      "inputTokens": 134543,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6187392,
+          "cost": 0.0,
+          "inputTokens": 134543,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 30234
+        }
+      ],
+      "modelsUsed": [
+        "big-pickle"
+      ],
+      "outputTokens": 30234,
+      "totalCost": 0.0,
+      "totalTokens": 6364038
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 252288,
+      "date": "2026-05-14",
+      "inputTokens": 77741,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 252288,
+          "cost": 0.0,
+          "inputTokens": 77741,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 7340
+        }
+      ],
+      "modelsUsed": [
+        "big-pickle"
+      ],
+      "outputTokens": 7340,
+      "totalCost": 0.0,
+      "totalTokens": 338251
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 99265344,
+      "date": "2026-08-22",
+      "inputTokens": 2767407,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 99265280,
+          "cost": 0.0,
+          "inputTokens": 2757498,
+          "missingPricing": true,
+          "modelName": "x-preview-f-free",
+          "outputTokens": 527527
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 64,
+          "cost": 0.0,
+          "inputTokens": 9909,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 17
+        }
+      ],
+      "modelsUsed": [
+        "x-preview-f-free",
+        "big-pickle"
+      ],
+      "outputTokens": 527544,
+      "totalCost": 0.0,
+      "totalTokens": 102619134
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 78099968,
+      "date": "2026-08-23",
+      "inputTokens": 3045788,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 78099968,
+          "cost": 0.0,
+          "inputTokens": 3045788,
+          "missingPricing": true,
+          "modelName": "x-preview-f-free",
+          "outputTokens": 374840
+        }
+      ],
+      "modelsUsed": [
+        "x-preview-f-free"
+      ],
+      "outputTokens": 374840,
+      "totalCost": 0.0,
+      "totalTokens": 81578334
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 135641920,
+      "date": "2026-08-24",
+      "inputTokens": 2558893,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 135641920,
+          "cost": 0.0,
+          "inputTokens": 2558893,
+          "missingPricing": true,
+          "modelName": "x-preview-f-free",
+          "outputTokens": 400114
+        }
+      ],
+      "modelsUsed": [
+        "x-preview-f-free"
+      ],
+      "outputTokens": 400114,
+      "totalCost": 0.0,
+      "totalTokens": 138679963
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 48085376,
+      "date": "2026-08-25",
+      "inputTokens": 1518657,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 48085376,
+          "cost": 0.0,
+          "inputTokens": 1518657,
+          "missingPricing": true,
+          "modelName": "x-preview-f-free",
+          "outputTokens": 75580
+        }
+      ],
+      "modelsUsed": [
+        "x-preview-f-free"
+      ],
+      "outputTokens": 75580,
+      "totalCost": 0.0,
+      "totalTokens": 49744015
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 24140929,
+      "date": "2026-08-30",
+      "inputTokens": 1191794,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 24140929,
+          "cost": 0.0,
+          "inputTokens": 1191794,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.2-contributor-free",
+          "outputTokens": 86252
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.2-contributor-free"
+      ],
+      "outputTokens": 86252,
+      "totalCost": 0.0,
+      "totalTokens": 25441848
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 7550906,
+      "date": "2026-09-01",
+      "inputTokens": 137072,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7550906,
+          "cost": 0.0,
+          "inputTokens": 137072,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.2-contributor-free",
+          "outputTokens": 19006
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.2-contributor-free"
+      ],
+      "outputTokens": 19006,
+      "totalCost": 0.0,
+      "totalTokens": 7724004
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 97730018,
+      "date": "2026-09-02",
+      "inputTokens": 8853386,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 97730018,
+          "cost": 0.0,
+          "inputTokens": 8853386,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.2-contributor-free",
+          "outputTokens": 143272
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.2-contributor-free"
+      ],
+      "outputTokens": 143272,
+      "totalCost": 0.0,
+      "totalTokens": 106763674
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 50436645,
+      "date": "2026-09-03",
+      "inputTokens": 3278859,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10462838,
+          "cost": 0.0,
+          "inputTokens": 2336503,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.2-contributor-free",
+          "outputTokens": 5113
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 39973807,
+          "cost": 0.0,
+          "inputTokens": 942356,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 73819
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.2-contributor-free",
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 78932,
+      "totalCost": 0.0,
+      "totalTokens": 53823196
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 31341866,
+      "date": "2026-09-04",
+      "inputTokens": 2173311,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 31341866,
+          "cost": 0.0,
+          "inputTokens": 2173311,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 66215
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 66215,
+      "totalCost": 0.0,
+      "totalTokens": 33627026
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 106012368,
+      "date": "2026-09-05",
+      "inputTokens": 4216658,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 106012368,
+          "cost": 0.0,
+          "inputTokens": 4216658,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 161109
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 161109,
+      "totalCost": 0.0,
+      "totalTokens": 110489756
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 48926839,
+      "date": "2026-09-06",
+      "inputTokens": 2303726,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 48926839,
+          "cost": 0.0,
+          "inputTokens": 2303726,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 126546
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 126546,
+      "totalCost": 0.0,
+      "totalTokens": 51452731
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 66690800,
+      "date": "2026-09-07",
+      "inputTokens": 2605103,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 66690800,
+          "cost": 0.0,
+          "inputTokens": 2605103,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 179875
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 179875,
+      "totalCost": 0.0,
+      "totalTokens": 69564034
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 17654470,
+      "date": "2026-09-08",
+      "inputTokens": 2766986,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 17654470,
+          "cost": 0.0,
+          "inputTokens": 2766986,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 36773
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 36773,
+      "totalCost": 0.0,
+      "totalTokens": 20491857
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 109885918,
+      "date": "2026-09-09",
+      "inputTokens": 3750925,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 109885918,
+          "cost": 0.0,
+          "inputTokens": 3750925,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 149242
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 149242,
+      "totalCost": 0.0,
+      "totalTokens": 113877931
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3229557,
+      "date": "2026-09-10",
+      "inputTokens": 271551,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3229557,
+          "cost": 0.0,
+          "inputTokens": 271551,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 11939
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 11939,
+      "totalCost": 0.0,
+      "totalTokens": 3522207
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 21189525,
+      "date": "2026-09-11",
+      "inputTokens": 1338887,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 21189525,
+          "cost": 0.0,
+          "inputTokens": 1338887,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 52842
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 52842,
+      "totalCost": 0.0,
+      "totalTokens": 22637626
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 31055742,
+      "date": "2026-09-12",
+      "inputTokens": 2279225,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 31055742,
+          "cost": 0.0,
+          "inputTokens": 2279225,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 105697
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 105697,
+      "totalCost": 0.0,
+      "totalTokens": 33486508
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 45321547,
+      "date": "2026-09-13",
+      "inputTokens": 4255170,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 45321547,
+          "cost": 0.0,
+          "inputTokens": 4255170,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 81908
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 81908,
+      "totalCost": 0.0,
+      "totalTokens": 49694724
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 17794105,
+      "date": "2026-09-14",
+      "inputTokens": 2019198,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 17794105,
+          "cost": 0.0,
+          "inputTokens": 2019198,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 56250
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 56250,
+      "totalCost": 0.0,
+      "totalTokens": 19899588
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 69966569,
+      "date": "2026-09-15",
+      "inputTokens": 3917379,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 69966569,
+          "cost": 0.0,
+          "inputTokens": 3917379,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 130830
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 130830,
+      "totalCost": 0.0,
+      "totalTokens": 74118108
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 111452602,
+      "date": "2026-09-16",
+      "inputTokens": 11016468,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 111452602,
+          "cost": 0.0,
+          "inputTokens": 11016468,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 259470
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 259470,
+      "totalCost": 0.0,
+      "totalTokens": 122937089
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 44562602,
+      "date": "2026-09-17",
+      "inputTokens": 1367499,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9752,
+          "cost": 0.0,
+          "inputTokens": 19457,
+          "missingPricing": true,
+          "modelName": "union-alpha",
+          "outputTokens": 141
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 44552850,
+          "cost": 0.0,
+          "inputTokens": 1348042,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 121112
+        }
+      ],
+      "modelsUsed": [
+        "union-alpha",
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 121253,
+      "totalCost": 0.0,
+      "totalTokens": 46150849
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1363863,
+      "date": "2026-09-18",
+      "inputTokens": 287770,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1363863,
+          "cost": 0.0,
+          "inputTokens": 287770,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 1035
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 1035,
+      "totalCost": 0.0,
+      "totalTokens": 1653284
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 142748261,
+      "date": "2026-09-30",
+      "inputTokens": 5015406,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 142748261,
+          "cost": 0.0,
+          "inputTokens": 5015406,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 251375
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 251375,
+      "totalCost": 0.0,
+      "totalTokens": 148201467
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 35340453,
+      "date": "2026-10-01",
+      "inputTokens": 2055767,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 35340453,
+          "cost": 0.0,
+          "inputTokens": 2055767,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 75387
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 75387,
+      "totalCost": 0.0,
+      "totalTokens": 37528158
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 72628821,
+      "date": "2026-10-02",
+      "inputTokens": 7610568,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 72628821,
+          "cost": 0.0,
+          "inputTokens": 7610568,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 239001
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 239001,
+      "totalCost": 0.0,
+      "totalTokens": 80654270
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 293187965,
+      "date": "2026-10-03",
+      "inputTokens": 4634154,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 293187965,
+          "cost": 0.0,
+          "inputTokens": 4634154,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 304866
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 304866,
+      "totalCost": 0.0,
+      "totalTokens": 298502609
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 979450,
+      "date": "2026-10-06",
+      "inputTokens": 125643,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 979450,
+          "cost": 0.0,
+          "inputTokens": 125643,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 4842
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 4842,
+      "totalCost": 0.0,
+      "totalTokens": 1116507
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 95267813,
+      "date": "2026-10-07",
+      "inputTokens": 2013480,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 95267813,
+          "cost": 0.0,
+          "inputTokens": 2013480,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 182533
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 182533,
+      "totalCost": 0.0,
+      "totalTokens": 97612687
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 286810764,
+      "date": "2026-10-08",
+      "inputTokens": 3928892,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 286810764,
+          "cost": 0.0,
+          "inputTokens": 3928892,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 364337
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 364337,
+      "totalCost": 0.0,
+      "totalTokens": 291492972
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 86274850,
+      "date": "2026-10-09",
+      "inputTokens": 7039084,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 86274850,
+          "cost": 0.0,
+          "inputTokens": 7039084,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 235119
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 235119,
+      "totalCost": 0.0,
+      "totalTokens": 93668377
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 75972329,
+      "date": "2026-10-10",
+      "inputTokens": 4762004,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 52356969,
+          "cost": 0.0,
+          "inputTokens": 2735112,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 72870
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 23615360,
+          "cost": 0.0,
+          "inputTokens": 2026892,
+          "missingPricing": true,
+          "modelName": "step-5-preview-free",
+          "outputTokens": 73132
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free",
+        "step-5-preview-free"
+      ],
+      "outputTokens": 146002,
+      "totalCost": 0.0,
+      "totalTokens": 81082156
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 140967477,
+      "date": "2026-10-11",
+      "inputTokens": 5228404,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 140967477,
+          "cost": 0.0,
+          "inputTokens": 5228404,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 258323
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 258323,
+      "totalCost": 0.0,
+      "totalTokens": 146607821
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 36018857,
+      "date": "2026-10-12",
+      "inputTokens": 1973720,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 36018857,
+          "cost": 0.0,
+          "inputTokens": 1973720,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 80479
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 80479,
+      "totalCost": 0.0,
+      "totalTokens": 38131384
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 15985525,
+      "date": "2026-10-13",
+      "inputTokens": 729940,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 15985525,
+          "cost": 0.0,
+          "inputTokens": 729940,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 13859
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 13859,
+      "totalCost": 0.0,
+      "totalTokens": 16740836
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3886161,
+      "date": "2026-10-14",
+      "inputTokens": 200381,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3886161,
+          "cost": 0.0,
+          "inputTokens": 200381,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 13724
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 13724,
+      "totalCost": 0.0,
+      "totalTokens": 4107239
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 957140,
+      "date": "2026-10-15",
+      "inputTokens": 227247,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 957140,
+          "cost": 0.0,
+          "inputTokens": 227247,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 4422
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 4422,
+      "totalCost": 0.0,
+      "totalTokens": 1193551
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 123386112,
+      "date": "2026-10-16",
+      "inputTokens": 12977677,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 123386112,
+          "cost": 0.0,
+          "inputTokens": 12977677,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 761484
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 761484,
+      "totalCost": 0.0,
+      "totalTokens": 138404019
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 26184704,
+      "date": "2026-10-17",
+      "inputTokens": 1310080,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 26184704,
+          "cost": 0.0,
+          "inputTokens": 1310080,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 40995
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 40995,
+      "totalCost": 0.0,
+      "totalTokens": 27680451
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 63596902,
+      "date": "2026-10-18",
+      "inputTokens": 6515892,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 29956736,
+          "cost": 0.0,
+          "inputTokens": 2863294,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 119823
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 32922688,
+          "cost": 0.0,
+          "inputTokens": 2839748,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 92224
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 18864,
+          "cost": 0.0,
+          "inputTokens": 171926,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-lightning-free",
+          "outputTokens": 1261
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 98304,
+          "cost": 0.0,
+          "inputTokens": 1365,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 260
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1942,
+          "cost": 0.0,
+          "inputTokens": 93373,
+          "missingPricing": true,
+          "modelName": "space-bunny-free",
+          "outputTokens": 68
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 598368,
+          "cost": 0.0,
+          "inputTokens": 546186,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 9367
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "glm-5.3-flash-free",
+        "nemotron-3.5-lightning-free",
+        "big-pickle",
+        "space-bunny-free",
+        "nemotron-3.5-super-vl-free"
+      ],
+      "outputTokens": 223003,
+      "totalCost": 0.0,
+      "totalTokens": 70768563
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 124057048,
+      "date": "2026-10-19",
+      "inputTokens": 5876850,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 114916056,
+          "cost": 0.0,
+          "inputTokens": 5210793,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 378546
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9140992,
+          "cost": 0.0,
+          "inputTokens": 666057,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 19536
+        }
+      ],
+      "modelsUsed": [
+        "glm-5.3-flash-free",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 398082,
+      "totalCost": 0.0,
+      "totalTokens": 130966610
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 115043840,
+      "date": "2026-10-20",
+      "inputTokens": 8848258,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 115043840,
+          "cost": 0.0,
+          "inputTokens": 8848258,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 394670
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 394670,
+      "totalCost": 0.0,
+      "totalTokens": 124917330
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 286080502,
+      "date": "2026-10-21",
+      "inputTokens": 6474060,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 79310848,
+          "cost": 0.0,
+          "inputTokens": 2110464,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 254666
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 37193792,
+          "cost": 0.0,
+          "inputTokens": 2024669,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 127790
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 18796,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 96
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 146818038,
+          "cost": 0.0,
+          "inputTokens": 1621738,
+          "missingPricing": true,
+          "modelName": "minimax-m3.1-flash-free",
+          "outputTokens": 225995
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 16768,
+          "cost": 0.0,
+          "inputTokens": 21125,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-lightning-free",
+          "outputTokens": 384
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 22741056,
+          "cost": 0.0,
+          "inputTokens": 677268,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 21059
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "glm-5.3-flash-free",
+        "nemotron-3.5-super-vl-free",
+        "minimax-m3.1-flash-free",
+        "nemotron-3.5-lightning-free",
+        "beam-free"
+      ],
+      "outputTokens": 629990,
+      "totalCost": 0.0,
+      "totalTokens": 294003078
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 72207624,
+      "date": "2026-10-22",
+      "inputTokens": 2296255,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 13022600,
+          "cost": 0.0,
+          "inputTokens": 62910,
+          "missingPricing": true,
+          "modelName": "minimax-m3.1-flash-free",
+          "outputTokens": 78005
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 44788480,
+          "cost": 0.0,
+          "inputTokens": 1537141,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 172096
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 14396544,
+          "cost": 0.0,
+          "inputTokens": 696204,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 29434
+        }
+      ],
+      "modelsUsed": [
+        "minimax-m3.1-flash-free",
+        "deepseek-v4.1-flash-free",
+        "glm-5.3-flash-free"
+      ],
+      "outputTokens": 279535,
+      "totalCost": 0.0,
+      "totalTokens": 75145640
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 64397760,
+      "date": "2026-10-23",
+      "inputTokens": 1913104,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 19613376,
+          "cost": 0.0,
+          "inputTokens": 857616,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 69956
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 43045248,
+          "cost": 0.0,
+          "inputTokens": 928097,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 143831
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1739136,
+          "cost": 0.0,
+          "inputTokens": 127391,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 13404
+        }
+      ],
+      "modelsUsed": [
+        "glm-5.3-flash-free",
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 227191,
+      "totalCost": 0.0,
+      "totalTokens": 66880767
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 5027648,
+      "date": "2026-10-24",
+      "inputTokens": 442554,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 5027648,
+          "cost": 0.0,
+          "inputTokens": 442554,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 28574
+        }
+      ],
+      "modelsUsed": [
+        "glm-5.3-flash-free"
+      ],
+      "outputTokens": 28574,
+      "totalCost": 0.0,
+      "totalTokens": 5550507
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 79457432,
+      "date": "2026-10-25",
+      "inputTokens": 1879057,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 79457432,
+          "cost": 0.0,
+          "inputTokens": 1879057,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 227178
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 227178,
+      "totalCost": 0.0,
+      "totalTokens": 81921894
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 153718528,
+      "date": "2026-10-26",
+      "inputTokens": 2108100,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 46942720,
+          "cost": 0.0,
+          "inputTokens": 1283118,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 101986
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 106775808,
+          "cost": 0.0,
+          "inputTokens": 824982,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 33954
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 135940,
+      "totalCost": 0.0,
+      "totalTokens": 156155696
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 237164096,
+      "date": "2026-10-27",
+      "inputTokens": 3980875,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 71221120,
+          "cost": 0.0,
+          "inputTokens": 1075634,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 143055
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3093184,
+          "cost": 0.0,
+          "inputTokens": 231569,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 14092
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 162849792,
+          "cost": 0.0,
+          "inputTokens": 2673672,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 24343
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "glm-5.3-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 181490,
+      "totalCost": 0.0,
+      "totalTokens": 241526322
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 41688000,
+      "date": "2026-10-28",
+      "inputTokens": 1503547,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 13533056,
+          "cost": 0.0,
+          "inputTokens": 505143,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 37034
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 24874624,
+          "cost": 0.0,
+          "inputTokens": 768634,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 24028
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3280320,
+          "cost": 0.0,
+          "inputTokens": 229770,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 18290
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free",
+        "glm-5.3-flash-free"
+      ],
+      "outputTokens": 79352,
+      "totalCost": 0.0,
+      "totalTokens": 43366851
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 83961216,
+      "date": "2026-10-29",
+      "inputTokens": 2123268,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 35454464,
+          "cost": 0.0,
+          "inputTokens": 899398,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 113718
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 48506752,
+          "cost": 0.0,
+          "inputTokens": 1223870,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 184861
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 298579,
+      "totalCost": 0.0,
+      "totalTokens": 86563096
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 43009920,
+      "date": "2026-10-30",
+      "inputTokens": 965902,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 22735232,
+          "cost": 0.0,
+          "inputTokens": 289645,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 66458
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 20274688,
+          "cost": 0.0,
+          "inputTokens": 676257,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 21573
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 88031,
+      "totalCost": 0.0,
+      "totalTokens": 44166042
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 51586176,
+      "date": "2026-10-31",
+      "inputTokens": 1922109,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 17972480,
+          "cost": 0.0,
+          "inputTokens": 756581,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 67255
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 33613696,
+          "cost": 0.0,
+          "inputTokens": 1165528,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 46910
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 114165,
+      "totalCost": 0.0,
+      "totalTokens": 53719235
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 17619328,
+      "date": "2026-11-02",
+      "inputTokens": 945445,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 150400,
+          "cost": 0.0,
+          "inputTokens": 259811,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 812
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 17468928,
+          "cost": 0.0,
+          "inputTokens": 685634,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 47649
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 48461,
+      "totalCost": 0.0,
+      "totalTokens": 18711494
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 19574784,
+      "date": "2026-11-03",
+      "inputTokens": 1022121,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3005184,
+          "cost": 0.0,
+          "inputTokens": 523080,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 1838
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1451392,
+          "cost": 0.0,
+          "inputTokens": 94693,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 4255
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 15118208,
+          "cost": 0.0,
+          "inputTokens": 404348,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 47173
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "glm-5.3-flash-free",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 53266,
+      "totalCost": 0.0,
+      "totalTokens": 20764669
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 50853248,
+      "date": "2026-11-04",
+      "inputTokens": 1161193,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 26856064,
+          "cost": 0.09604374600000004,
+          "inputTokens": 261930,
+          "modelName": "deepseek/deepseek-v4.1-flash",
+          "outputTokens": 57483,
+          "storedCost": 0.09604374600000004
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 770048,
+          "cost": 0.0,
+          "inputTokens": 384539,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 787
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 23227136,
+          "cost": 0.0,
+          "inputTokens": 514724,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 72561
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek/deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 130831,
+      "totalCost": 0.09604374600000004,
+      "totalTokens": 52304194
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 183113600,
+      "date": "2026-11-05",
+      "inputTokens": 599491,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 183113600,
+          "cost": 0.4381289249999996,
+          "inputTokens": 599491,
+          "modelName": "deepseek/deepseek-v4.1-flash",
+          "outputTokens": 205019,
+          "storedCost": 0.4381289249999996
+        }
+      ],
+      "modelsUsed": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "outputTokens": 205019,
+      "totalCost": 0.4381289249999996,
+      "totalTokens": 184108080
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3474560,
+      "date": "2026-11-06",
+      "inputTokens": 50589,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3474560,
+          "cost": 0.011704515,
+          "inputTokens": 50589,
+          "modelName": "deepseek/deepseek-v4.1-flash",
+          "outputTokens": 4889,
+          "storedCost": 0.011704515
+        }
+      ],
+      "modelsUsed": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "outputTokens": 4889,
+      "totalCost": 0.011704515,
+      "totalTokens": 3534144
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 215632560,
+      "date": "2026-11-07",
+      "inputTokens": 4721811,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 80452096,
+          "cost": 0.0,
+          "inputTokens": 1426107,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 262610
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 92222272,
+          "cost": 0.0,
+          "inputTokens": 1534647,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 140134
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 157207,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 47
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 391680,
+          "cost": 0.0,
+          "inputTokens": 340576,
+          "missingPricing": true,
+          "modelName": "iceman-free",
+          "outputTokens": 6978
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 42566512,
+          "cost": 0.0,
+          "inputTokens": 1263274,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 65924
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free",
+        "glm-5.3-flash-free",
+        "iceman-free",
+        "nemotron-3.5-super-vl-free"
+      ],
+      "outputTokens": 475693,
+      "totalCost": 0.0,
+      "totalTokens": 221129357
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 80463840,
+      "date": "2026-11-08",
+      "inputTokens": 2297710,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 407584,
+          "cost": 0.0,
+          "inputTokens": 182661,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 7390
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10327552,
+          "cost": 0.0,
+          "inputTokens": 490468,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 33766
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 15196096,
+          "cost": 0.0,
+          "inputTokens": 396036,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 35758
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 668288,
+          "cost": 0.0,
+          "inputTokens": 420894,
+          "missingPricing": true,
+          "modelName": "inkling-2-small-free",
+          "outputTokens": 1489
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 53864320,
+          "cost": 0.0,
+          "inputTokens": 807651,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 42170
+        }
+      ],
+      "modelsUsed": [
+        "nemotron-3.5-super-vl-free",
+        "deepseek-v4.1-flash-free",
+        "glm-5.3-flash-free",
+        "inkling-2-small-free",
+        "beam-free"
+      ],
+      "outputTokens": 120573,
+      "totalCost": 0.0,
+      "totalTokens": 82993948
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 75404928,
+      "date": "2026-11-09",
+      "inputTokens": 1778518,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2186624,
+          "cost": 0.0,
+          "inputTokens": 252319,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 3838
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 73218304,
+          "cost": 0.0,
+          "inputTokens": 1526199,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 175395
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 179233,
+      "totalCost": 0.0,
+      "totalTokens": 77544655
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 72063488,
+      "date": "2026-11-10",
+      "inputTokens": 1510634,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 25418752,
+          "cost": 0.0,
+          "inputTokens": 811897,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 25703
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 46644736,
+          "cost": 0.0,
+          "inputTokens": 698737,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 175374
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 201077,
+      "totalCost": 0.0,
+      "totalTokens": 73915756
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 10279816,
+      "date": "2026-11-12",
+      "inputTokens": 586913,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 576,
+          "cost": 0.0,
+          "inputTokens": 128615,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 116
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10279240,
+          "cost": 0.0,
+          "inputTokens": 458298,
+          "missingPricing": true,
+          "modelName": "minimax-m3.1-flash-free",
+          "outputTokens": 36825
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "minimax-m3.1-flash-free"
+      ],
+      "outputTokens": 36941,
+      "totalCost": 0.0,
+      "totalTokens": 10994391
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 13656089,
+      "date": "2026-11-13",
+      "inputTokens": 455802,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 11217280,
+          "cost": 0.0,
+          "inputTokens": 196287,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 34884
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2438809,
+          "cost": 0.0,
+          "inputTokens": 259515,
+          "missingPricing": true,
+          "modelName": "minimax-m3.1-flash-free",
+          "outputTokens": 8337
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "minimax-m3.1-flash-free"
+      ],
+      "outputTokens": 43221,
+      "totalCost": 0.0,
+      "totalTokens": 14200378
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 22100544,
+      "date": "2026-11-14",
+      "inputTokens": 372155,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 12023808,
+          "cost": 0.0,
+          "inputTokens": 37274,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 58485
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10076736,
+          "cost": 0.0,
+          "inputTokens": 334881,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 20733
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 79218,
+      "totalCost": 0.0,
+      "totalTokens": 22580942
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1791232,
+      "date": "2026-11-15",
+      "inputTokens": 200324,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1791232,
+          "cost": 0.0,
+          "inputTokens": 200324,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 785
+        }
+      ],
+      "modelsUsed": [
+        "beam-free"
+      ],
+      "outputTokens": 785,
+      "totalCost": 0.0,
+      "totalTokens": 1993198
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 22595840,
+      "date": "2026-11-17",
+      "inputTokens": 825181,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 22595840,
+          "cost": 0.0,
+          "inputTokens": 825181,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 131650
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 131650,
+      "totalCost": 0.0,
+      "totalTokens": 23722310
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 12649856,
+      "date": "2026-11-18",
+      "inputTokens": 293351,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 12649856,
+          "cost": 0.0,
+          "inputTokens": 293351,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 39740
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 39740,
+      "totalCost": 0.0,
+      "totalTokens": 13052529
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 43030784,
+      "date": "2026-11-19",
+      "inputTokens": 1318513,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 33431680,
+          "cost": 0.0,
+          "inputTokens": 996723,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 83439
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9599104,
+          "cost": 0.0,
+          "inputTokens": 321790,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 20966
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 104405,
+      "totalCost": 0.0,
+      "totalTokens": 44560153
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 31487168,
+      "date": "2026-11-20",
+      "inputTokens": 1298990,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8115328,
+          "cost": 0.0,
+          "inputTokens": 95980,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 31329
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 23371840,
+          "cost": 0.0,
+          "inputTokens": 1203010,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 44732
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free"
+      ],
+      "outputTokens": 76061,
+      "totalCost": 0.0,
+      "totalTokens": 32932986
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 47141696,
+      "date": "2026-11-21",
+      "inputTokens": 1711132,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 28314432,
+          "cost": 0.0,
+          "inputTokens": 1185801,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 45514
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 18827264,
+          "cost": 0.0,
+          "inputTokens": 525331,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 80986
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 126500,
+      "totalCost": 0.0,
+      "totalTokens": 49041650
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 7781698,
+      "date": "2026-11-22",
+      "inputTokens": 135525,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7771392,
+          "cost": 0.0,
+          "inputTokens": 107847,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 39356
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 42,
+          "cost": 0.0,
+          "inputTokens": 14865,
+          "missingPricing": true,
+          "modelName": "z-ai/glm-4.7-flash-free",
+          "outputTokens": 25
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10264,
+          "cost": 0.0,
+          "inputTokens": 12813,
+          "missingPricing": true,
+          "modelName": "tidepool-alpha-free",
+          "outputTokens": 14
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "z-ai/glm-4.7-flash-free",
+        "tidepool-alpha-free"
+      ],
+      "outputTokens": 39395,
+      "totalCost": 0.0,
+      "totalTokens": 8001423
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 115347024,
+      "date": "2026-11-23",
+      "inputTokens": 3532893,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6178560,
+          "cost": 0.0,
+          "inputTokens": 144744,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 21712
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 57920512,
+          "cost": 0.0,
+          "inputTokens": 1686462,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 58869
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 51247952,
+          "cost": 0.0,
+          "inputTokens": 1701687,
+          "missingPricing": true,
+          "modelName": "tidepool-alpha-free",
+          "outputTokens": 46820
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "beam-free",
+        "tidepool-alpha-free"
+      ],
+      "outputTokens": 127401,
+      "totalCost": 0.0,
+      "totalTokens": 119104952
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 993305891,
+      "date": "2026-11-24",
+      "inputTokens": 12247559,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 908102272,
+          "cost": 10.396677732000017,
+          "inputTokens": 8466983,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 856008
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8367139,
+          "cost": 0.035064378,
+          "inputTokens": 136395,
+          "modelName": "muse-spark-1.3-contributor",
+          "outputTokens": 15726
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 38091328,
+          "cost": 0.0,
+          "inputTokens": 2717680,
+          "missingPricing": true,
+          "modelName": "tidepool-alpha-free",
+          "outputTokens": 20568
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 33885248,
+          "cost": 0.0,
+          "inputTokens": 759272,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 39271
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4859904,
+          "cost": 0.0,
+          "inputTokens": 167229,
+          "missingPricing": true,
+          "modelName": "iceman-contributor-free",
+          "outputTokens": 6734
+        }
+      ],
+      "modelsUsed": [
+        "tidepool-alpha-free",
+        "deepseek-v4.1-flash",
+        "beam-free",
+        "iceman-contributor-free",
+        "muse-spark-1.3-contributor"
+      ],
+      "outputTokens": 938307,
+      "totalCost": 10.431742110000014,
+      "totalTokens": 1007712291
+    },
+    {
+      "cacheCreationTokens": 13056,
+      "cacheReadTokens": 405625180,
+      "date": "2026-11-25",
+      "inputTokens": 5690147,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 13056,
+          "cacheReadTokens": 9214592,
+          "cost": 3.9879544000000005,
+          "inputTokens": 676167,
+          "modelName": "kimi-k3.1-pro",
+          "outputTokens": 44877
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 257480192,
+          "cost": 2.8514357519999978,
+          "inputTokens": 2337838,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 168350
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1154908,
+          "cost": 1.1292136000000002,
+          "inputTokens": 154378,
+          "modelName": "gemini-4-argon",
+          "outputTokens": 5049
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 83258752,
+          "cost": 0.0,
+          "inputTokens": 1641442,
+          "missingPricing": true,
+          "modelName": "hungerg-free",
+          "outputTokens": 87909
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 54516736,
+          "cost": 0.0,
+          "inputTokens": 880322,
+          "missingPricing": true,
+          "modelName": "hy4-flash-free",
+          "outputTokens": 64757
+        }
+      ],
+      "modelsUsed": [
+        "hungerg-free",
+        "kimi-k3.1-pro",
+        "hy4-flash-free",
+        "deepseek-v4.1-flash",
+        "gemini-4-argon"
+      ],
+      "outputTokens": 370942,
+      "totalCost": 7.968603751999994,
+      "totalTokens": 412188634
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 190662912,
+      "date": "2026-11-26",
+      "inputTokens": 2540450,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 180422528,
+          "cost": 2.1928705680000005,
+          "inputTokens": 2073694,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 175110
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 176000,
+          "cost": 0.294908,
+          "inputTokens": 84512,
+          "modelName": "grok-4.7",
+          "outputTokens": 1162
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 723456,
+          "cost": 0.0,
+          "inputTokens": 71079,
+          "missingPricing": true,
+          "modelName": "seaglass-alpha-free",
+          "outputTokens": 15207
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9340928,
+          "cost": 0.0,
+          "inputTokens": 311165,
+          "missingPricing": true,
+          "modelName": "hungerg-free",
+          "outputTokens": 22138
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash",
+        "grok-4.7",
+        "seaglass-alpha-free",
+        "hungerg-free"
+      ],
+      "outputTokens": 213617,
+      "totalCost": 2.4877785680000004,
+      "totalTokens": 193729676
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 95457920,
+      "date": "2026-11-27",
+      "inputTokens": 1505651,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 95341568,
+          "cost": 1.6222960080000006,
+          "inputTokens": 1488530,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 229471
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 116352,
+          "cost": 0.0,
+          "inputTokens": 17121,
+          "missingPricing": true,
+          "modelName": "hungerg-free",
+          "outputTokens": 965
+        }
+      ],
+      "modelsUsed": [
+        "hungerg-free",
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 230436,
+      "totalCost": 1.6222960080000006,
+      "totalTokens": 97468777
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 216889472,
+      "date": "2026-11-28",
+      "inputTokens": 2386563,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 138934912,
+          "cost": 1.7800794719999982,
+          "inputTokens": 1695524,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 192732
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 77954560,
+          "cost": 0.0,
+          "inputTokens": 691039,
+          "missingPricing": true,
+          "modelName": "seaglass-alpha-free",
+          "outputTokens": 148823
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash",
+        "seaglass-alpha-free"
+      ],
+      "outputTokens": 341555,
+      "totalCost": 1.7800794719999982,
+      "totalTokens": 219954739
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 31327488,
+      "date": "2026-11-29",
+      "inputTokens": 266987,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 31327488,
+          "cost": 0.41443702799999993,
+          "inputTokens": 266987,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 54749
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 54749,
+      "totalCost": 0.41443702799999993,
+      "totalTokens": 31716455
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 34735744,
+      "date": "2026-11-30",
+      "inputTokens": 588069,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 34735744,
+          "cost": 0.5694059639999998,
+          "inputTokens": 588069,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 53413
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 53413,
+      "totalCost": 0.5694059639999998,
+      "totalTokens": 35477622
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1424000,
+      "date": "2026-12-01",
+      "inputTokens": 633860,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1424000,
+          "cost": 0.20448600000000003,
+          "inputTokens": 633860,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 2175
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 2175,
+      "totalCost": 0.20448600000000003,
+      "totalTokens": 2062680
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 102968448,
+      "date": "2026-12-02",
+      "inputTokens": 2985762,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 102968448,
+          "cost": 1.709993688,
+          "inputTokens": 2985762,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 71789
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 71789,
+      "totalCost": 1.709993688,
+      "totalTokens": 106117922
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 9955200,
+      "date": "2026-12-03",
+      "inputTokens": 217760,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9955200,
+          "cost": 0.1717056,
+          "inputTokens": 217760,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 18922
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 18922,
+      "totalCost": 0.1717056,
+      "totalTokens": 10211832
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 29969920,
+      "date": "2026-12-04",
+      "inputTokens": 587369,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 29969920,
+          "cost": 0.5310826200000001,
+          "inputTokens": 587369,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 60194
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 60194,
+      "totalCost": 0.5310826200000001,
+      "totalTokens": 30703166
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 134352256,
+      "date": "2026-12-05",
+      "inputTokens": 14389095,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9701248,
+          "cost": 0.19721848800000003,
+          "inputTokens": 162090,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 28350
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 124651008,
+          "cost": 0.0,
+          "inputTokens": 14227005,
+          "missingPricing": true,
+          "modelName": "subq-savant-1.4-free",
+          "outputTokens": 66015
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash",
+        "subq-savant-1.4-free"
+      ],
+      "outputTokens": 94365,
+      "totalCost": 0.19721848800000003,
+      "totalTokens": 148964768
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 66059776,
+      "date": "2026-12-06",
+      "inputTokens": 4748764,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 51344256,
+          "cost": 0.7722324360000002,
+          "inputTokens": 836923,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 55818
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 14715520,
+          "cost": 0.0,
+          "inputTokens": 3911841,
+          "modelName": "subq-savant-1.4-free",
+          "outputTokens": 27936
+        }
+      ],
+      "modelsUsed": [
+        "subq-savant-1.4-free",
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 83754,
+      "totalCost": 0.7722324360000002,
+      "totalTokens": 71065876
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 30407680,
+      "date": "2026-12-07",
+      "inputTokens": 837578,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 30407680,
+          "cost": 0.5691442800000004,
+          "inputTokens": 837578,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 54906
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 54906,
+      "totalCost": 0.5691442800000004,
+      "totalTokens": 31358112
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 43837056,
+      "date": "2026-12-08",
+      "inputTokens": 341903,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 43837056,
+          "cost": 0.4722552359999997,
+          "inputTokens": 341903,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 40031
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 40031,
+      "totalCost": 0.4722552359999997,
+      "totalTokens": 44267844
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3334016,
+      "date": "2026-12-09",
+      "inputTokens": 338060,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3334016,
+          "cost": 0.129152496,
+          "inputTokens": 338060,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 2033
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 2033,
+      "totalCost": 0.129152496,
+      "totalTokens": 3678518
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 25501440,
+      "date": "2026-12-10",
+      "inputTokens": 397074,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 25501440,
+          "cost": 0.41072484000000015,
+          "inputTokens": 397074,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 41240
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 41240,
+      "totalCost": 0.41072484000000015,
+      "totalTokens": 26014009
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 43136,
+      "date": "2026-12-11",
+      "inputTokens": 20867,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 43136,
+          "cost": 0.007729715999999999,
+          "inputTokens": 20867,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 229
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 229,
+      "totalCost": 0.007729715999999999,
+      "totalTokens": 65012
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 336185476,
+      "date": "2026-12-12",
+      "inputTokens": 3112161,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 162549376,
+          "cost": 1.7247886559999994,
+          "inputTokens": 1561068,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 108856
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 173636100,
+          "cost": 0.0,
+          "inputTokens": 1551093,
+          "missingPricing": true,
+          "modelName": "muse-ember-1.1-free",
+          "outputTokens": 198831
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash",
+        "muse-ember-1.1-free"
+      ],
+      "outputTokens": 307687,
+      "totalCost": 1.7247886559999994,
+      "totalTokens": 339882353
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 106932812,
+      "date": "2026-12-13",
+      "inputTokens": 2136190,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 20633984,
+          "cost": 0.47585060399999995,
+          "inputTokens": 1106849,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 7505
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 85856588,
+          "cost": 0.0,
+          "inputTokens": 808810,
+          "missingPricing": true,
+          "modelName": "muse-ember-1.1-free",
+          "outputTokens": 103720
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 442240,
+          "cost": 0.0,
+          "inputTokens": 220531,
+          "modelName": "subq-savant-1.4-free",
+          "outputTokens": 2040
+        }
+      ],
+      "modelsUsed": [
+        "muse-ember-1.1-free",
+        "deepseek-v4.1-flash",
+        "subq-savant-1.4-free"
+      ],
+      "outputTokens": 113265,
+      "totalCost": 0.47585060399999995,
+      "totalTokens": 109310247
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 59054280,
+      "date": "2026-12-14",
+      "inputTokens": 1098674,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 11612800,
+          "cost": 0.2195576999999999,
+          "inputTokens": 306951,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 15697
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 47441480,
+          "cost": 0.0,
+          "inputTokens": 791723,
+          "missingPricing": true,
+          "modelName": "muse-ember-1.1-free",
+          "outputTokens": 99289
+        }
+      ],
+      "modelsUsed": [
+        "muse-ember-1.1-free",
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 114986,
+      "totalCost": 0.2195576999999999,
+      "totalTokens": 60402128
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 149053904,
+      "date": "2026-12-15",
+      "inputTokens": 2502594,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 127218532,
+          "cost": 2.061953292,
+          "inputTokens": 2454907,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 215566
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 21835372,
+          "cost": 0.0,
+          "inputTokens": 47687,
+          "missingPricing": true,
+          "modelName": "muse-ember-1.1-free",
+          "outputTokens": 14616
+        }
+      ],
+      "modelsUsed": [
+        "muse-ember-1.1-free",
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 230182,
+      "totalCost": 2.061953292,
+      "totalTokens": 152055562
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 13056,
+    "cacheReadTokens": 8244578623,
+    "inputTokens": 259207702,
+    "outputTokens": 15229762,
+    "totalCost": 35.47809574000001,
+    "totalTokens": 8534655342,
+    "unpricedModels": [
+      "beam-free",
+      "big-pickle",
+      "deepseek-v4.1-flash-free",
+      "glm-5.3-flash-free",
+      "hungerg-free",
+      "hy4-flash-free",
+      "iceman-contributor-free",
+      "iceman-free",
+      "inkling-2-small-free",
+      "minimax-m3.1-flash-free",
+      "muse-ember-1.1-free",
+      "muse-spark-1.2-contributor-free",
+      "muse-spark-1.3-contributor-free",
+      "nemotron-3.5-lightning-free",
+      "nemotron-3.5-super-vl-free",
+      "seaglass-alpha-free",
+      "space-bunny-free",
+      "step-5-preview-free",
+      "subq-savant-1.4-free",
+      "tidepool-alpha-free",
+      "union-alpha",
+      "x-preview-f-free",
+      "z-ai/glm-4.7-flash-free"
+    ]
+  }
+}

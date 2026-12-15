@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usage Atlas — leverage, measured on one ccusage ledger</title>
+    <meta
+      name="description"
+      content="An audited operating record of a one-person, multi-agent practice: agent CLIs, models, sessions, cache reuse and cadence from one ccusage ledger, reconciled to the cent and read ten ways. Not a token scoreboard."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="keywords"
+      content="ccusage, multi-agent workflow, engineering leverage, coding agents, token usage, LLM spend, operating record, Claude Code, OpenCode, Codex, data visualisation"
+    />
+    <meta name="theme-color" content="#DCE2D6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Usage Atlas" />
+    <meta property="og:title" content="Usage Atlas — leverage, measured" />
+    <meta
+      property="og:description"
+      content="An operating record of a one-person, multi-agent practice: efficiency, range and cadence from one audited ccusage ledger, set ten ways. Not a token scoreboard — evidence, reconciled to the cent."
+    />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:alt" content="The Usage Atlas index: ten plates reading the same ccusage ledger." />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Usage Atlas — leverage, measured" />
+    <meta
+      name="twitter:description"
+      content="An operating record of a one-person, multi-agent practice: efficiency, range and cadence from one audited ccusage ledger, set ten ways. Not a token scoreboard."
+    />
+    <meta name="twitter:image" content="/og.png" />
+    <meta name="twitter:image:alt" content="The Usage Atlas index: ten plates reading the same ccusage ledger." />
+    <meta name="author" content="Tirup Mehta" />
+    <meta name="color-scheme" content="dark light" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Usage Atlas",
+            "alternateName": "cc-usage-atlas",
+            "description": "An operating record of a one-person, multi-agent practice: efficiency, range and cadence from one audited ccusage ledger, read ten ways. Not a token scoreboard.",
+            "inLanguage": "en",
+            "author": { "@type": "Person", "name": "Tirup Mehta", "url": "https://tirup.in" },
+            "publisher": { "@type": "Organization", "name": "Usage Atlas" }
+          },
+          {
+            "@type": "Dataset",
+            "name": "ccusage ledger — daily, monthly, weekly, session and block exports",
+            "description": "Local token-usage record exported with npx ccusage (daily, monthly, weekly, session and blocks, plus per-agent daily exports), priced at public list rates with discounted cache reads. The list floor counts unpriced models at zero; the headline adds a separately labeled mid-tier estimate for those models.",
+            "creator": { "@type": "SoftwareApplication", "name": "ccusage" },
+            "includedInDataCatalog": { "@type": "WebSite", "name": "Usage Atlas" },
+            "keywords": ["ccusage", "multi-agent workflow", "engineering leverage", "token usage", "LLM spend", "cache hit ratio"],
+            "variableMeasured": ["cost (USD)", "tokens", "input tokens", "output tokens", "cache read", "cache creation", "sessions", "models", "active days"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does token spend prove good engineering?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not by itself. Usage Atlas presents an operating record — efficiency, range and cadence — from one audited ccusage ledger, and explicitly does not claim that volume is a measure of code quality, seniority, or business outcomes. Shipped work is the verdict; the ledger is the operating record behind it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does the ledger actually measure?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Local token usage exported with npx ccusage and priced at published list rates with discounted cache reads. The list floor counts unpriced models at zero; the headline total adds a separately labeled mid-tier estimate for those models. Subscriptions, credits and cloud runs are excluded."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why should the figures be trusted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "One local ccusage export produces one JSON ledger that drives every plate, PDF and film. Totals are computed before rounding, quiet days and zero months are shown, and rounded components are disclosed as such."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can the figures be reproduced?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The record comes from npx ccusage daily monthly weekly session blocks --json; the atlas distils those exports into one ledger and every number on every plate is derived from it."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width:640px;margin:48px auto;padding:0 20px;font-family:Georgia,serif;color:#11160f">
+        <h1>Usage Atlas needs JavaScript</h1>
+        <p>
+          This atlas sets one ccusage ledger ten different ways, and the plates are drawn live in your browser.
+          Enable JavaScript to read them — or open
+          <a href="/cc-usage-atlas-look-08-cartography.pdf">the cartography plate as a PDF</a>.
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

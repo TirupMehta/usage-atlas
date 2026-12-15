@@ -1,0 +1,1799 @@
+{
+  "totals": {
+    "cacheCreationTokens": 30760318,
+    "cacheReadTokens": 12138495346,
+    "inputTokens": 343839470,
+    "outputTokens": 26411841,
+    "totalCost": 644.1462095510001,
+    "totalTokens": 12556543560,
+    "unpricedModels": [
+      "beam-free",
+      "big-pickle",
+      "deepseek-v4.1-flash-free",
+      "glm-5.3-flash-free",
+      "hungerg-free",
+      "hy4-flash-free",
+      "iceman-contributor-free",
+      "iceman-free",
+      "inkling-2-small-free",
+      "minimax-m3.1-flash-free",
+      "muse-ember-1.1-free",
+      "muse-spark-1.2-contributor-free",
+      "muse-spark-1.3-contributor-free",
+      "nemotron-3.5-lightning-free",
+      "nemotron-3.5-super-vl-free",
+      "seaglass-alpha-free",
+      "space-bunny-free",
+      "step-5-preview-free",
+      "subq-savant-1.4-free",
+      "tidepool-alpha-free",
+      "union-alpha",
+      "x-preview-f-free",
+      "z-ai/glm-4.7-flash-free"
+    ]
+  },
+  "weekly": [
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 6439680,
+      "inputTokens": 212284,
+      "metadata": {
+        "agents": [
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6439680,
+          "cost": 0.0,
+          "inputTokens": 212284,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 37574
+        }
+      ],
+      "modelsUsed": [
+        "big-pickle"
+      ],
+      "outputTokens": 37574,
+      "period": "2026-05-11",
+      "totalCost": 0,
+      "totalTokens": 6702289
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 216064,
+      "inputTokens": 34910,
+      "metadata": {
+        "agents": [
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 216064,
+          "cost": 0.014194079999999998,
+          "inputTokens": 34910,
+          "modelName": "gpt-5.6-luna",
+          "outputTokens": 2409,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 163584,
+              "inputTokens": 13285,
+              "outputTokens": 2045,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 52480,
+              "inputTokens": 21625,
+              "outputTokens": 364,
+              "tier": "unknown"
+            }
+          ]
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5.6-luna"
+      ],
+      "outputTokens": 2409,
+      "period": "2026-08-10",
+      "totalCost": 0.014194079999999998,
+      "totalTokens": 253383
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 238910272,
+      "inputTokens": 7751923,
+      "metadata": {
+        "agents": [
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 14839296,
+          "cost": 4.9149012,
+          "inputTokens": 642627,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 55149,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 14839296,
+              "inputTokens": 642627,
+              "outputTokens": 55149,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 46705664,
+          "cost": 1.39187708,
+          "inputTokens": 1296101,
+          "modelName": "gpt-5.6-luna",
+          "outputTokens": 165453,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 42894080,
+              "inputTokens": 1086794,
+              "outputTokens": 138714,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 3811584,
+              "inputTokens": 209307,
+              "outputTokens": 26739,
+              "tier": "unknown"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 177365248,
+          "cost": 0.0,
+          "inputTokens": 5803286,
+          "missingPricing": true,
+          "modelName": "x-preview-f-free",
+          "outputTokens": 902367
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 64,
+          "cost": 0.0,
+          "inputTokens": 9909,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 17
+        }
+      ],
+      "modelsUsed": [
+        "big-pickle",
+        "gpt-5.6-luna",
+        "gpt-5.6-terra",
+        "x-preview-f-free"
+      ],
+      "outputTokens": 1122986,
+      "period": "2026-08-17",
+      "totalCost": 6.3067782800000005,
+      "totalTokens": 247901758
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 464806184,
+      "inputTokens": 30077718,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 209051946,
+          "cost": 32.13766245000001,
+          "inputTokens": 15767142,
+          "modelName": "gemini-3.7-flash-high",
+          "outputTokens": 998703
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10661516,
+          "cost": 7.191577800000001,
+          "inputTokens": 982846,
+          "modelName": "claude-sonnet-4-6",
+          "outputTokens": 69307
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4148476,
+          "cost": 5.084573000000001,
+          "inputTokens": 325092,
+          "modelName": "claude-opus-4-6",
+          "outputTokens": 55395
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8974354,
+          "cost": 3.6308016999999997,
+          "inputTokens": 5657926,
+          "modelName": "gemini-3-flash-preview",
+          "outputTokens": 58004
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 21901731,
+          "cost": 3.362859074999999,
+          "inputTokens": 1485484,
+          "modelName": "gemini-3.7-flash-medium",
+          "outputTokens": 141052
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.139145,
+          "inputTokens": 512906,
+          "modelName": "gemini-3.1-flash-lite",
+          "outputTokens": 7279
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2199936,
+          "cost": 0.08428112,
+          "inputTokens": 76978,
+          "modelName": "gpt-5.6-luna",
+          "outputTokens": 20739
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 183727296,
+          "cost": 0.0,
+          "inputTokens": 4077550,
+          "missingPricing": true,
+          "modelName": "x-preview-f-free",
+          "outputTokens": 475694
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 24140929,
+          "cost": 0.0,
+          "inputTokens": 1191794,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.2-contributor-free",
+          "outputTokens": 86252
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-4-6",
+        "claude-sonnet-4-6",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.7-flash-high",
+        "gemini-3.7-flash-medium",
+        "gpt-5.6-luna",
+        "muse-spark-1.2-contributor-free",
+        "x-preview-f-free"
+      ],
+      "outputTokens": 1912425,
+      "period": "2026-08-24",
+      "totalCost": 51.63090014500003,
+      "totalTokens": 497280125
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 855191886,
+      "inputTokens": 60451522,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 294251186,
+          "cost": 44.944281449999984,
+          "inputTokens": 23943305,
+          "modelName": "gemini-3.7-flash-high",
+          "outputTokens": 817640
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 210727340,
+          "cost": 29.90953275,
+          "inputTokens": 14777373,
+          "modelName": "gemini-3.8-flash-high",
+          "outputTokens": 473399
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7427833,
+          "cost": 3.9282999000000003,
+          "inputTokens": 327430,
+          "modelName": "claude-sonnet-4-6",
+          "outputTokens": 47844
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 786885,
+          "cost": 0.20609675,
+          "inputTokens": 247951,
+          "modelName": "gemini-3-flash-preview",
+          "outputTokens": 7952
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.02805925,
+          "inputTokens": 100561,
+          "modelName": "gemini-3.1-flash-lite",
+          "outputTokens": 1946
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0152721,
+          "inputTokens": 91890,
+          "modelName": "gpt-oss-120b-medium",
+          "outputTokens": 2481
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 115743762,
+          "cost": 0.0,
+          "inputTokens": 11326961,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.2-contributor-free",
+          "outputTokens": 167391
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 226254880,
+          "cost": 0.0,
+          "inputTokens": 9636051,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 427689
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-6",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.7-flash-high",
+        "gemini-3.8-flash-high",
+        "gpt-oss-120b-medium",
+        "muse-spark-1.2-contributor-free",
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 1946342,
+      "period": "2026-08-31",
+      "totalCost": 79.03154219999998,
+      "totalTokens": 918745982
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 295027559,
+      "inputTokens": 17267847,
+      "metadata": {
+        "agents": [
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 295027559,
+          "cost": 0.0,
+          "inputTokens": 17267847,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 618276
+        }
+      ],
+      "modelsUsed": [
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 618276,
+      "period": "2026-09-07",
+      "totalCost": 0,
+      "totalTokens": 313274887
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 261445091,
+      "inputTokens": 20232099,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8022470,
+          "cost": 1.7359432499999998,
+          "inputTokens": 1289619,
+          "modelName": "gemini-3.8-flash-high",
+          "outputTokens": 25192
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 5205632,
+          "cost": 1.6146144,
+          "inputTokens": 184318,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 17071
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3077248,
+          "cost": 0.09954736,
+          "inputTokens": 149752,
+          "modelName": "gpt-5.6-luna",
+          "outputTokens": 6710,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 3077248,
+              "inputTokens": 149752,
+              "outputTokens": 6710,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0000315,
+          "inputTokens": 96,
+          "modelName": "gemini-3.1-flash-lite",
+          "outputTokens": 5
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 245129989,
+          "cost": 0.0,
+          "inputTokens": 18588857,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 568697
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9752,
+          "cost": 0.0,
+          "inputTokens": 19457,
+          "missingPricing": true,
+          "modelName": "union-alpha",
+          "outputTokens": 141
+        }
+      ],
+      "modelsUsed": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.8-flash-high",
+        "gpt-5.6-luna",
+        "gpt-5.6-terra",
+        "muse-spark-1.3-contributor-free",
+        "union-alpha"
+      ],
+      "outputTokens": 617816,
+      "period": "2026-09-14",
+      "totalCost": 3.45013651,
+      "totalTokens": 282756384
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 549943004,
+      "inputTokens": 19664979,
+      "metadata": {
+        "agents": [
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1019136,
+          "cost": 0.4536272,
+          "inputTokens": 84676,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 6704,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 455168,
+              "inputTokens": 9705,
+              "outputTokens": 1929,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 563968,
+              "inputTokens": 74971,
+              "outputTokens": 4775,
+              "tier": "unknown"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4742656,
+          "cost": 0.13193672,
+          "inputTokens": 126576,
+          "modelName": "gpt-5.6-luna",
+          "outputTokens": 9807,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 4742656,
+              "inputTokens": 126576,
+              "outputTokens": 9807,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 275712,
+          "cost": 0.01834232,
+          "inputTokens": 137832,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 3604,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 275712,
+              "inputTokens": 137832,
+              "outputTokens": 3604,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 543905500,
+          "cost": 0.0,
+          "inputTokens": 19315895,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 870629
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5.6-luna",
+        "gpt-5.6-terra",
+        "gpt-6-luna",
+        "muse-spark-1.3-contributor-free"
+      ],
+      "outputTokens": 890744,
+      "period": "2026-09-28",
+      "totalCost": 0.60390624,
+      "totalTokens": 571293207
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 707609596,
+      "inputTokens": 24954140,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6939520,
+          "cost": 2.6473819999999995,
+          "inputTokens": 335559,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 49030,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 4518784,
+              "inputTokens": 129728,
+              "outputTokens": 31798,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2420736,
+              "inputTokens": 205831,
+              "outputTokens": 17232,
+              "tier": "unknown"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2349662,
+          "cost": 1.6588326000000002,
+          "inputTokens": 243803,
+          "modelName": "claude-sonnet-4-6",
+          "outputTokens": 14835
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8682235,
+          "cost": 1.3655006250000001,
+          "inputTokens": 646004,
+          "modelName": "gemini-3.8-flash-high",
+          "outputTokens": 16610
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3365496,
+          "cost": 0.6725868,
+          "inputTokens": 574176,
+          "modelName": "gemini-3-flash-preview",
+          "outputTokens": 44309
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.01579525,
+          "inputTokens": 57091,
+          "modelName": "gemini-3.1-flash-lite",
+          "outputTokens": 1015
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 662657323,
+          "cost": 0.0,
+          "inputTokens": 21070615,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 1118024
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 23615360,
+          "cost": 0.0,
+          "inputTokens": 2026892,
+          "missingPricing": true,
+          "modelName": "step-5-preview-free",
+          "outputTokens": 73132
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-6",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.8-flash-high",
+        "gpt-5.6-terra",
+        "muse-spark-1.3-contributor-free",
+        "step-5-preview-free"
+      ],
+      "outputTokens": 1316955,
+      "period": "2026-10-05",
+      "totalCost": 6.3600972749999976,
+      "totalTokens": 734972642
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 279503607,
+      "inputTokens": 24590818,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7675598,
+          "cost": 1.2000838500000002,
+          "inputTokens": 519452,
+          "modelName": "gemini-3.8-flash-high",
+          "outputTokens": 23394
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1812608,
+          "cost": 0.7339936,
+          "inputTokens": 136062,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 8279,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1142528,
+              "inputTokens": 92036,
+              "outputTokens": 5794,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 670080,
+              "inputTokens": 44026,
+              "outputTokens": 2485,
+              "tier": "unknown"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.00011275,
+          "inputTokens": 367,
+          "modelName": "gemini-3.1-flash-lite",
+          "outputTokens": 14
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 56847683,
+          "cost": 0.0,
+          "inputTokens": 3131288,
+          "missingPricing": true,
+          "modelName": "muse-spark-1.3-contributor-free",
+          "outputTokens": 112484
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 179527552,
+          "cost": 0.0,
+          "inputTokens": 17151051,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 922302
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 32922688,
+          "cost": 0.0,
+          "inputTokens": 2839748,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 92224
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 18864,
+          "cost": 0.0,
+          "inputTokens": 171926,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-lightning-free",
+          "outputTokens": 1261
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 98304,
+          "cost": 0.0,
+          "inputTokens": 1365,
+          "missingPricing": true,
+          "modelName": "big-pickle",
+          "outputTokens": 260
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1942,
+          "cost": 0.0,
+          "inputTokens": 93373,
+          "missingPricing": true,
+          "modelName": "space-bunny-free",
+          "outputTokens": 68
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 598368,
+          "cost": 0.0,
+          "inputTokens": 546186,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 9367
+        }
+      ],
+      "modelsUsed": [
+        "big-pickle",
+        "deepseek-v4.1-flash-free",
+        "gemini-3.1-flash-lite",
+        "gemini-3.8-flash-high",
+        "glm-5.3-flash-free",
+        "gpt-5.6-terra",
+        "muse-spark-1.3-contributor-free",
+        "nemotron-3.5-lightning-free",
+        "nemotron-3.5-super-vl-free",
+        "space-bunny-free"
+      ],
+      "outputTokens": 1169653,
+      "period": "2026-10-12",
+      "totalCost": 1.9341902000000004,
+      "totalTokens": 307241043
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 820502468,
+      "inputTokens": 30637705,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2754298,
+          "cost": 1.8695814000000002,
+          "inputTokens": 252459,
+          "modelName": "claude-sonnet-4-6",
+          "outputTokens": 19061
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8772290,
+          "cost": 1.484214,
+          "inputTokens": 534648,
+          "modelName": "gemini-3.8-flash-high",
+          "outputTokens": 81841
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 5736766,
+          "cost": 0.9546574499999998,
+          "inputTokens": 433215,
+          "modelName": "gemini-3.8-flash-medium",
+          "outputTokens": 14670
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 54669440,
+          "cost": 0.8326585999999999,
+          "inputTokens": 1269477,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 318033,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 54669440,
+              "inputTokens": 1269477,
+              "outputTokens": 318033,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 921216,
+          "cost": 0.41162719999999997,
+          "inputTokens": 88084,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 4268,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 921216,
+              "inputTokens": 88084,
+              "outputTokens": 4268,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1376604,
+          "cost": 0.2529857,
+          "inputTokens": 261979,
+          "modelName": "gemini-3-flash-preview",
+          "outputTokens": 13109
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.01936525,
+          "inputTokens": 67705,
+          "modelName": "gemini-3.1-flash-lite",
+          "outputTokens": 1626
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 191147416,
+          "cost": 0.0,
+          "inputTokens": 9231836,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 634300
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 370786840,
+          "cost": 0.0,
+          "inputTokens": 15969074,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 1211977
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 18796,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 96
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 159840638,
+          "cost": 0.0,
+          "inputTokens": 1684648,
+          "missingPricing": true,
+          "modelName": "minimax-m3.1-flash-free",
+          "outputTokens": 304000
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 16768,
+          "cost": 0.0,
+          "inputTokens": 21125,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-lightning-free",
+          "outputTokens": 384
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 24480192,
+          "cost": 0.0,
+          "inputTokens": 804659,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 34463
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "claude-sonnet-4-6",
+        "deepseek-v4.1-flash-free",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.8-flash-high",
+        "gemini-3.8-flash-medium",
+        "glm-5.3-flash-free",
+        "gpt-5.6-terra",
+        "gpt-6-luna",
+        "minimax-m3.1-flash-free",
+        "nemotron-3.5-lightning-free",
+        "nemotron-3.5-super-vl-free"
+      ],
+      "outputTokens": 2637828,
+      "period": "2026-10-19",
+      "totalCost": 5.825089600000002,
+      "totalTokens": 857051329
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 693414272,
+      "inputTokens": 14806733,
+      "metadata": {
+        "agents": [
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 81426688,
+          "cost": 1.14984458,
+          "inputTokens": 2020222,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 267111,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 81426688,
+              "inputTokens": 2020222,
+              "outputTokens": 267111,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 859648,
+          "cost": 0.6178935999999999,
+          "inputTokens": 182710,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 6712
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 207859072,
+          "cost": 0.0,
+          "inputTokens": 4809519,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 529506
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 396895360,
+          "cost": 0.0,
+          "inputTokens": 7332943,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 335669
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6373504,
+          "cost": 0.0,
+          "inputTokens": 461339,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 32382
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek-v4.1-flash-free",
+        "glm-5.3-flash-free",
+        "gpt-5.6-terra",
+        "gpt-6-luna"
+      ],
+      "outputTokens": 1171380,
+      "period": "2026-10-26",
+      "totalCost": 1.7677381800000003,
+      "totalTokens": 710260333
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 825226000,
+      "inputTokens": 16461941,
+      "metadata": {
+        "agents": [
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 250993536,
+          "cost": 3.49643566,
+          "inputTokens": 5003388,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 972323,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 250993536,
+              "inputTokens": 5003388,
+              "outputTokens": 972323,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3500544,
+          "cost": 2.4279428,
+          "inputTokens": 660193,
+          "modelName": "gpt-5.6-terra",
+          "outputTokens": 33954
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 213444224,
+          "cost": 0.5458771859999997,
+          "inputTokens": 912010,
+          "modelName": "deepseek/deepseek-v4.1-flash",
+          "outputTokens": 267391,
+          "storedCost": 0.5458771859999997
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 150012224,
+          "cost": 0.0,
+          "inputTokens": 3509728,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 185741
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 146593920,
+          "cost": 0.0,
+          "inputTokens": 3521281,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 463759
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 16647488,
+          "cost": 0.0,
+          "inputTokens": 647936,
+          "missingPricing": true,
+          "modelName": "glm-5.3-flash-free",
+          "outputTokens": 40060
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 391680,
+          "cost": 0.0,
+          "inputTokens": 340576,
+          "missingPricing": true,
+          "modelName": "iceman-free",
+          "outputTokens": 6978
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 42974096,
+          "cost": 0.0,
+          "inputTokens": 1445935,
+          "missingPricing": true,
+          "modelName": "nemotron-3.5-super-vl-free",
+          "outputTokens": 73314
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 668288,
+          "cost": 0.0,
+          "inputTokens": 420894,
+          "missingPricing": true,
+          "modelName": "inkling-2-small-free",
+          "outputTokens": 1489
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "deepseek-v4.1-flash-free",
+        "deepseek/deepseek-v4.1-flash",
+        "glm-5.3-flash-free",
+        "gpt-5.6-terra",
+        "gpt-6-luna",
+        "iceman-free",
+        "inkling-2-small-free",
+        "nemotron-3.5-super-vl-free"
+      ],
+      "outputTokens": 2045009,
+      "period": "2026-11-02",
+      "totalCost": 6.470255645999999,
+      "totalTokens": 844709824
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 10849564,
+      "cacheReadTokens": 1391771136,
+      "inputTokens": 4910916,
+      "metadata": {
+        "agents": [
+          "claude",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 9955934,
+          "cacheCreationTokens": 9955934,
+          "cacheReadTokens": 1157689442,
+          "cost": 178.2074262,
+          "inputTokens": 6328,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 2260209
+        },
+        {
+          "cacheCreation1hTokens": 730112,
+          "cacheCreationTokens": 730112,
+          "cacheReadTokens": 36667506,
+          "cost": 14.557829199999993,
+          "inputTokens": 208,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 69130
+        },
+        {
+          "cacheCreation1hTokens": 93216,
+          "cacheCreationTokens": 93216,
+          "cacheReadTokens": 2072547,
+          "cost": 2.1939685000000004,
+          "inputTokens": 32,
+          "modelName": "claude-opus-4-8",
+          "outputTokens": 9015
+        },
+        {
+          "cacheCreation1hTokens": 70302,
+          "cacheCreationTokens": 70302,
+          "cacheReadTokens": 45544,
+          "cost": 0.30117079999999996,
+          "inputTokens": 2,
+          "modelName": "claude-sonnet-5",
+          "outputTokens": 1085
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 39473920,
+          "cost": 0.0,
+          "inputTokens": 1728036,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 51175
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 143104128,
+          "cost": 0.0,
+          "inputTokens": 2458497,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 444138
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 12718049,
+          "cost": 0.0,
+          "inputTokens": 717813,
+          "missingPricing": true,
+          "modelName": "minimax-m3.1-flash-free",
+          "outputTokens": 45162
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "claude-opus-4-8",
+        "claude-opus-5-5",
+        "claude-sonnet-5",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash-free",
+        "minimax-m3.1-flash-free"
+      ],
+      "outputTokens": 2879914,
+      "period": "2026-11-09",
+      "totalCost": 195.26039469999998,
+      "totalTokens": 1410899932
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 7348908,
+      "cacheReadTokens": 800033660,
+      "inputTokens": 6985904,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude",
+          "codex",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 7348908,
+          "cacheCreationTokens": 7348908,
+          "cacheReadTokens": 579617399,
+          "cost": 99.39931390000001,
+          "inputTokens": 3436,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 1203507
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 53612672,
+          "cost": 0.70327112,
+          "inputTokens": 1208194,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 92650,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 53612672,
+              "inputTokens": 1208194,
+              "outputTokens": 92650,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2116547,
+          "cost": 0.399713775,
+          "inputTokens": 191582,
+          "modelName": "gemini-3.8-flash-high",
+          "outputTokens": 8991
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 103391360,
+          "cost": 0.0,
+          "inputTokens": 2844413,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 406500
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 61285376,
+          "cost": 0.0,
+          "inputTokens": 2710601,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 111212
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 42,
+          "cost": 0.0,
+          "inputTokens": 14865,
+          "missingPricing": true,
+          "modelName": "z-ai/glm-4.7-flash-free",
+          "outputTokens": 25
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10264,
+          "cost": 0.0,
+          "inputTokens": 12813,
+          "missingPricing": true,
+          "modelName": "tidepool-alpha-free",
+          "outputTokens": 14
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash-free",
+        "gemini-3.8-flash-high",
+        "gpt-6-luna",
+        "tidepool-alpha-free",
+        "z-ai/glm-4.7-flash-free"
+      ],
+      "outputTokens": 1822899,
+      "period": "2026-11-16",
+      "totalCost": 100.502298795,
+      "totalTokens": 816731889
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 343101,
+      "cacheReadTokens": 2092638943,
+      "inputTokens": 28713922,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude",
+          "codex",
+          "dsh",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1611608960,
+          "cost": 19.25779656000001,
+          "inputTokens": 16329556,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 1676420
+        },
+        {
+          "cacheCreationTokens": 13056,
+          "cacheReadTokens": 9214592,
+          "cost": 3.9879544000000005,
+          "inputTokens": 676167,
+          "modelName": "kimi-k3.1-pro",
+          "outputTokens": 44877
+        },
+        {
+          "cacheCreation1hTokens": 225994,
+          "cacheCreationTokens": 225994,
+          "cacheReadTokens": 12747275,
+          "cost": 2.6490155,
+          "inputTokens": 206,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 46990
+        },
+        {
+          "cacheCreation1hTokens": 86277,
+          "cacheCreationTokens": 86277,
+          "cacheReadTokens": 1511329,
+          "cost": 1.8049738000000002,
+          "inputTokens": 28,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 40619
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1154908,
+          "cost": 1.1292136000000002,
+          "inputTokens": 154378,
+          "modelName": "gemini-4-argon",
+          "outputTokens": 5049
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2719134,
+          "cost": 0.82054155,
+          "inputTokens": 265321,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 21635
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 25166976,
+          "cost": 0.303353256,
+          "inputTokens": 170070,
+          "modelName": "deepseek-flash",
+          "outputTokens": 84442
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 176000,
+          "cost": 0.294908,
+          "inputTokens": 84512,
+          "modelName": "grok-4.7",
+          "outputTokens": 1162
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1861632,
+          "cost": 0.03966242,
+          "inputTokens": 108041,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 20484,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1861632,
+              "inputTokens": 108041,
+              "outputTokens": 20484,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8367139,
+          "cost": 0.035064378,
+          "inputTokens": 136395,
+          "modelName": "muse-spark-1.3-contributor",
+          "outputTokens": 15726
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 17774,
+          "cacheReadTokens": 16710,
+          "cost": 0.00419745,
+          "inputTokens": 6,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 3616
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6178560,
+          "cost": 0.0,
+          "inputTokens": 144744,
+          "missingPricing": true,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 21712
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 91805760,
+          "cost": 0.0,
+          "inputTokens": 2445734,
+          "missingPricing": true,
+          "modelName": "beam-free",
+          "outputTokens": 98140
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 89339280,
+          "cost": 0.0,
+          "inputTokens": 4419367,
+          "missingPricing": true,
+          "modelName": "tidepool-alpha-free",
+          "outputTokens": 67388
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4859904,
+          "cost": 0.0,
+          "inputTokens": 167229,
+          "missingPricing": true,
+          "modelName": "iceman-contributor-free",
+          "outputTokens": 6734
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 92716032,
+          "cost": 0.0,
+          "inputTokens": 1969728,
+          "missingPricing": true,
+          "modelName": "hungerg-free",
+          "outputTokens": 111012
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 54516736,
+          "cost": 0.0,
+          "inputTokens": 880322,
+          "missingPricing": true,
+          "modelName": "hy4-flash-free",
+          "outputTokens": 64757
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 78678016,
+          "cost": 0.0,
+          "inputTokens": 762118,
+          "missingPricing": true,
+          "modelName": "seaglass-alpha-free",
+          "outputTokens": 164030
+        }
+      ],
+      "modelsUsed": [
+        "beam-free",
+        "claude-haiku-5-5",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "deepseek-flash",
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-free",
+        "gemini-4-argon",
+        "gemini-4-hydrogen",
+        "gpt-6-luna",
+        "grok-4.7",
+        "hungerg-free",
+        "hy4-flash-free",
+        "iceman-contributor-free",
+        "kimi-k3.1-pro",
+        "muse-spark-1.3-contributor",
+        "seaglass-alpha-free",
+        "tidepool-alpha-free"
+      ],
+      "outputTokens": 2494793,
+      "period": "2026-11-23",
+      "totalCost": 30.326680914000004,
+      "totalTokens": 2126997598
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 8887956,
+      "cacheReadTokens": 876318207,
+      "inputTokens": 24608232,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 5139520,
+          "cacheCreationTokens": 8756218,
+          "cacheReadTokens": 492276302,
+          "cost": 95.25382120000005,
+          "inputTokens": 5588,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 1641519
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 240098816,
+          "cost": 4.156124796,
+          "inputTokens": 6011833,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 290661
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4566419,
+          "cost": 1.3385114249999999,
+          "inputTokens": 451955,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 25661
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 81000,
+          "cacheReadTokens": 0,
+          "cost": 0.407648,
+          "inputTokens": 2,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 132
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 50738,
+          "cacheReadTokens": 10142,
+          "cost": 0.00835997,
+          "inputTokens": 8,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 3831
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 139366528,
+          "cost": 0.0,
+          "inputTokens": 18138846,
+          "missingPricing": true,
+          "modelName": "subq-savant-1.4-free",
+          "outputTokens": 93951
+        }
+      ],
+      "modelsUsed": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash",
+        "gemini-4-hydrogen",
+        "subq-savant-1.4-free"
+      ],
+      "outputTokens": 2055755,
+      "period": "2026-11-30",
+      "totalCost": 101.16446539100006,
+      "totalTokens": 912490133
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 3164385,
+      "cacheReadTokens": 764665589,
+      "inputTokens": 7668999,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 2951373,
+          "cacheCreationTokens": 2951373,
+          "cacheReadTokens": 203216890,
+          "cost": 38.86417100000001,
+          "inputTokens": 2000,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 673299
+        },
+        {
+          "cacheCreation1hTokens": 213012,
+          "cacheCreationTokens": 213012,
+          "cacheReadTokens": 14476892,
+          "cost": 5.9769584,
+          "inputTokens": 166,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 68841
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 286306688,
+          "cost": 3.789645828,
+          "inputTokens": 4603399,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 254800
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 730191,
+          "cost": 0.840824325,
+          "inputTokens": 483000,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 1649
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 259492688,
+          "cost": 0.0,
+          "inputTokens": 2359903,
+          "missingPricing": true,
+          "modelName": "muse-ember-1.1-free",
+          "outputTokens": 302551
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 442240,
+          "cost": 0.0,
+          "inputTokens": 220531,
+          "modelName": "subq-savant-1.4-free",
+          "outputTokens": 2040
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash",
+        "gemini-4-hydrogen",
+        "muse-ember-1.1-free",
+        "subq-savant-1.4-free"
+      ],
+      "outputTokens": 1303180,
+      "period": "2026-12-07",
+      "totalCost": 49.47159955300002,
+      "totalTokens": 777399967
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 166404,
+      "cacheReadTokens": 214832128,
+      "inputTokens": 3806878,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude",
+          "dsh",
+          "opencode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 138831332,
+          "cost": 2.281510992,
+          "inputTokens": 2761858,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 231263
+        },
+        {
+          "cacheCreation1hTokens": 166404,
+          "cacheCreationTokens": 166404,
+          "cacheReadTokens": 5944010,
+          "cost": 1.4171189999999996,
+          "inputTokens": 76,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 15695
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 491938,
+          "cost": 0.32731185000000007,
+          "inputTokens": 152086,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 1833
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 69564848,
+          "cost": 0.0,
+          "inputTokens": 892858,
+          "missingPricing": true,
+          "modelName": "muse-ember-1.1-free",
+          "outputTokens": 117112
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash",
+        "gemini-4-hydrogen",
+        "muse-ember-1.1-free"
+      ],
+      "outputTokens": 365903,
+      "period": "2026-12-14",
+      "totalCost": 4.025941842,
+      "totalTokens": 219580855
+    }
+  ]
+}

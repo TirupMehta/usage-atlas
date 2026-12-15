@@ -1,0 +1,31 @@
+{
+  "name": "Usage Atlas — ten readings of a ccusage ledger",
+  "short_name": "Usage Atlas",
+  "description": "Ten designed readings of one local ccusage ledger: spend, tokens, models, sessions, streaks, and the agents that produced them.",
+  "lang": "en",
+  "start_url": "./?from=installed",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#DCE2D6",
+  "theme_color": "#DCE2D6",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

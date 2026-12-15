@@ -1,0 +1,403 @@
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
+}
+
+:root {
+  color-scheme: dark;
+  --ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Strict atlas scale: exactly three text sizes and three spacing steps
+     across every plate, the shell, overlays, PDFs and the index. */
+  --type-1: 0.875rem; /* 14px — labels, metadata, controls */
+  --type-2: 1rem; /* 16px — body, subheads and figures */
+  --type-3: 4rem; /* 64px — display headlines and hero numerals */
+  --space-1: 0.5rem; /* 8px — tight inline rhythm */
+  --space-2: 1rem; /* 16px — component padding and mobile gutter */
+  --space-3: 2rem; /* 32px — desktop gutter and section rhythm */
+}
+
+.text-display {
+  font-size: var(--type-3);
+  line-height: 1.05;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(128, 128, 128, 0.38) transparent;
+}
+
+html::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.38);
+  border-radius: 999px;
+}
+
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  font-variant-numeric: tabular-nums;
+  font-optical-sizing: auto;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+@media screen {
+  main#content::after {
+    content: "";
+    display: block;
+    height: calc(var(--space-3) * 6);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #f0c674;
+  color: #101010;
+}
+
+.grain-overlay {
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.5'/></svg>");
+  background-size: 180px 180px;
+  mix-blend-mode: soft-light;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.ease-fluid {
+  transition-timing-function: var(--ease-fluid);
+}
+
+.transition-colors,
+.transition-all,
+.transition-transform,
+.transition-opacity {
+  transition-timing-function: var(--ease-fluid);
+}
+
+/* reveal primitives */
+.rv {
+  opacity: 0;
+  transform: translateY(64px);
+  filter: blur(12px);
+  transition:
+    opacity 900ms var(--ease-fluid),
+    transform 900ms var(--ease-fluid),
+    filter 900ms var(--ease-fluid);
+  will-change: opacity, transform;
+}
+.rv.in {
+  opacity: 1;
+  transform: none;
+  filter: blur(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rv {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* thin scrollbars inside data panes */
+.pane {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, currentColor 32%, transparent) transparent;
+}
+.pane::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.pane::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 999px;
+}
+.pane::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Plate index                                                         */
+/* ------------------------------------------------------------------ */
+
+@keyframes plate-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes plate-preview-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes plate-index-out {
+  to {
+    opacity: 0;
+  }
+}
+
+.plate-index-sheet {
+  animation: plate-sheet-in 480ms var(--ease-fluid) both;
+}
+
+.plate-preview-art {
+  animation: plate-preview-in 260ms var(--ease-fluid) both;
+}
+
+/* The filter row has its own Clear button; hide the browser's duplicate search cancel icon. */
+#plate-filter::-webkit-search-cancel-button,
+#plate-filter::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.plate-index.is-closing {
+  animation: plate-index-out 220ms var(--ease-fluid) both;
+  pointer-events: none;
+}
+
+.plate-index.is-closing .plate-index-sheet,
+.plate-index.is-closing .plate-preview-art {
+  animation: none;
+  opacity: 1;
+}
+
+.plate-index ::selection {
+  background: #b53217;
+  color: #dce2d6;
+}
+
+.plate-index :focus-visible {
+  outline: 2px solid #b53217;
+  outline-offset: 3px;
+  border-radius: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* Plate dock                                                          */
+/* ------------------------------------------------------------------ */
+
+@keyframes plate-dock-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.plate-dock {
+  animation: plate-dock-in 720ms var(--ease-fluid) 500ms backwards;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  box-shadow: 0 24px 48px -32px rgba(21, 21, 15, 0.45);
+  border-radius: 2px;
+}
+
+.plate-dock[data-hidden="true"] {
+  opacity: 0;
+  transform: translateY(calc(100% + 1.5rem));
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Method sheet                                                        */
+/* ------------------------------------------------------------------ */
+
+.plate-method {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(17, 22, 15, 0.28) transparent;
+}
+
+/* ------------------------------------------------------------------ */
+/* Plate change curtain                                                */
+/* ------------------------------------------------------------------ */
+
+@keyframes plate-curtain-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes plate-curtain-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes curtain-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(38px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes curtain-rule {
+  to {
+    width: 100%;
+  }
+}
+
+.plate-curtain {
+  will-change: transform;
+}
+.plate-curtain.is-in {
+  animation: plate-curtain-in 390ms cubic-bezier(0.76, 0, 0.24, 1) both;
+}
+.plate-curtain.is-out {
+  animation: plate-curtain-out 540ms cubic-bezier(0.76, 0, 0.24, 1) both;
+}
+.curtain-inner {
+  animation: curtain-content-in 640ms var(--ease-fluid) both;
+}
+.curtain-rule {
+  width: 0;
+  animation: curtain-rule 900ms var(--ease-fluid) 180ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plate-index-sheet,
+  .plate-preview-art,
+  .plate-dock,
+  .plate-curtain,
+  .curtain-inner,
+  .curtain-rule {
+    animation: none !important;
+  }
+  .curtain-rule {
+    width: 100%;
+  }
+}
+
+.print-brief {
+  display: none;
+}
+
+@media print {
+  .screen-chrome {
+    display: none !important;
+  }
+
+  .print-brief {
+    display: block !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+@media print {
+  @page {
+    margin: 0;
+    size: auto;
+  }
+
+  html,
+  body {
+    overflow: visible !important;
+    height: auto !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* On a paged surface dvh equals the page height, which would force every
+     plate wrapper to a full extra page. Let print height come from content. */
+  .min-h-dvh {
+    min-height: 0 !important;
+  }
+
+  main#content::after {
+    display: none !important;
+  }
+
+  .rv {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+  }
+  [data-word] {
+    opacity: 1 !important;
+  }
+}
+
