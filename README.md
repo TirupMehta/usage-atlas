@@ -200,7 +200,7 @@ npm run export:pages     # regenerate public/downloads/*.pdf against a running s
 - Link canonical slug URLs such as `https://tirup.in/#paper-ledger` or the PDFs at `/downloads/<slug>.pdf`.
 - Every PDF closes with the Ledger brief, so readers and AI tools see the claim, the methodology and the limits alongside the artwork.
 - `tirup.in` attribution and author metadata live in `src/components/LedgerBrief.tsx`, `src/lib/video.ts`, and `index.html` (JSON-LD `author`).
-- Once deployed, add the live URL to the GitHub repository **Website** field and to JSON-LD `sameAs` (site + repository) so search and AI engines resolve one consistent entity.
+- The GitHub repository is linked from JSON-LD `sameAs` and `<link rel="me">` metadata alongside `tirup.in`; once the site is deployed at a specific page URL, add that URL there too so search and AI engines resolve one consistent entity.
 
 ## License
 

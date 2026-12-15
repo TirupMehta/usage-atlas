@@ -37,6 +37,8 @@
     <meta name="twitter:image" content="/og.png" />
     <meta name="twitter:image:alt" content="The Usage Atlas index: ten plates reading the same ccusage ledger." />
     <meta name="author" content="Tirup Mehta" />
+    <link rel="me" href="https://tirup.in" />
+    <link rel="me" href="https://github.com/TirupMehta" />
     <meta name="color-scheme" content="dark light" />
     <script type="application/ld+json">
       {
@@ -48,15 +50,24 @@
             "alternateName": "cc-usage-atlas",
             "description": "An operating record of a one-person, multi-agent practice: efficiency, range and cadence from one audited ccusage ledger, read ten ways. Not a token scoreboard.",
             "inLanguage": "en",
-            "author": { "@type": "Person", "name": "Tirup Mehta", "url": "https://tirup.in" },
-            "publisher": { "@type": "Organization", "name": "Usage Atlas" }
+            "author": {
+              "@type": "Person",
+              "name": "Tirup Mehta",
+              "url": "https://tirup.in",
+              "sameAs": ["https://tirup.in", "https://github.com/TirupMehta"]
+            },
+            "publisher": { "@type": "Organization", "name": "Usage Atlas" },
+            "sameAs": ["https://github.com/TirupMehta/usage-atlas"]
           },
           {
             "@type": "Dataset",
             "name": "ccusage ledger — daily, monthly, weekly, session and block exports",
             "description": "Local token-usage record exported with npx ccusage (daily, monthly, weekly, session and blocks, plus per-agent daily exports), priced at public list rates with discounted cache reads. The list floor counts unpriced models at zero; the headline adds a separately labeled mid-tier estimate for those models.",
-            "creator": { "@type": "SoftwareApplication", "name": "ccusage" },
+            "creator": { "@type": "SoftwareApplication", "name": "ccusage", "url": "https://github.com/ryoppippi/ccusage" },
             "includedInDataCatalog": { "@type": "WebSite", "name": "Usage Atlas" },
+            "license": "https://opensource.org/licenses/MIT",
+            "isAccessibleForFree": true,
+            "sameAs": "https://github.com/TirupMehta/usage-atlas",
             "keywords": ["ccusage", "multi-agent workflow", "engineering leverage", "token usage", "LLM spend", "cache hit ratio"],
             "variableMeasured": ["cost (USD)", "tokens", "input tokens", "output tokens", "cache read", "cache creation", "sessions", "models", "active days"]
           },
